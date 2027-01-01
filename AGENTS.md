@@ -2,6 +2,10 @@
 
 芳賀胃腸科内科クリニックのWebサイト（Nuxt 3 + Nuxt Content + UnoCSS）。記事は `content/` 配下の Markdown で、Nuxt Studio から編集されることもある。
 
+## 本番サイト
+
+https://haga-ichouka.com/
+
 ## デザイン（Figma）
 
 このプロジェクトに対応するFigmaファイル: [hagaClinic](https://www.figma.com/design/tTiP9X0PZMZxcCCe1kiz8e/hagaClinic)
