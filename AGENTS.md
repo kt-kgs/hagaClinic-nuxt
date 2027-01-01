@@ -2,6 +2,10 @@
 
 芳賀胃腸科内科クリニックのWebサイト（Nuxt 3 + Nuxt Content + UnoCSS）。記事は `content/` 配下の Markdown で、Nuxt Studio から編集されることもある。
 
+## デザイン（Figma）
+
+このプロジェクトに対応するFigmaファイル: [hagaClinic](https://www.figma.com/design/tTiP9X0PZMZxcCCe1kiz8e/hagaClinic)
+
 ## content/news/ のファイル名
 
 - 新規ファイルは `YYMMDD-英小文字のスラッグ.md`（例: `260916-influenza-vaccination.md`）。ドット区切りにすると Nuxt Content が日付をURLから取り除くため、翌年の同じ内容のお知らせとURLが衝突し、新しい記事が表示されなくなる。
